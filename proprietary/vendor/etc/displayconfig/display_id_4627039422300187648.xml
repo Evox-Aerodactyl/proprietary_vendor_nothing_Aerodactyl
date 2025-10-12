@@ -1,5 +1,5 @@
 <displayConfiguration>
-    <screenBrightnessMap>
+    <screenBrightnessMap interpolation="linear">
         <point>
             <value>0.0</value>
             <nits>2.0</nits>
@@ -50,12 +50,12 @@
             <timeMaxSecs>300</timeMaxSecs>
             <timeMinSecs>60</timeMinSecs>
         </timing>
-        <minimumHdrPercentOfScreen>0.4</minimumHdrPercentOfScreen>
+        <minimumHdrPercentOfScreen>0</minimumHdrPercentOfScreen>
         <!--sdrHdrRatioMap, backed by spline, must have at least two entries -->
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.0</sdrNits>
-                <hdrRatio>4.5</hdrRatio>
+                <hdrRatio>4.0</hdrRatio>
             </point>
             <point>
                 <sdrNits>100.0</sdrNits>
@@ -76,10 +76,6 @@
             <point>
                 <sdrNits>500.0</sdrNits>
                 <hdrRatio>1.8</hdrRatio>
-            </point>
-            <point>
-                <sdrNits>600.0</sdrNits>
-                <hdrRatio>1.5</hdrRatio>
             </point>
             <point>
                 <sdrNits>700.0</sdrNits>
