@@ -1334,7 +1334,7 @@ PRODUCT_PACKAGES += \
     manifest_apuware_utils.xml \
     manifest_cameraprovider.xml \
     manifest_hwcomposer.xml \
-    manifest_media_c2_V1_1_default.xml \
+    manifest_media_c2_V1_2_default.xml \
     manifest_mmlpq.xml \
     mtkgnss-batching.xml \
     vendor.mediatek.hardware.neuropilot.agent@1.0-service.xml \
