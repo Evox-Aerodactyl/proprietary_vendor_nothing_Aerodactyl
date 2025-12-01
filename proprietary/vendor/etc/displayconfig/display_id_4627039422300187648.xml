@@ -5,28 +5,36 @@
             <nits>2.0</nits>
         </point>
         <point>
-            <value>0.04884</value>
-            <nits>3.5</nits>
+            <value>0.010500</value>
+            <nits>3.0</nits>
         </point>
         <point>
-            <value>0.37607</value>
-            <nits>80.0</nits>
+            <value>0.124054</value>
+            <nits>8.0</nits>
         </point>
         <point>
-            <value>0.42222</value>
+            <value>0.195848</value>
+            <nits>20</nits>
+        </point>
+        <point>
+            <value>0.308669</value>
+            <nits>50</nits>
+        </point>
+        <point>
+            <value>0.439072</value>
             <nits>100.0</nits>
         </point>
         <point>
-            <value>0.58046</value>
+            <value>0.598779</value>
             <nits>200.0</nits>
         </point>
         <point>
-            <value>0.70232</value>
+            <value>0.72039</value>
             <nits>300.0</nits>
         </point>
         <point>
             <value>0.85836</value>
-            <nits>470.0</nits>
+            <nits>450.0</nits>
         </point>
         <point>
             <value>0.9221</value>
@@ -50,7 +58,7 @@
             <timeMaxSecs>300</timeMaxSecs>
             <timeMinSecs>60</timeMinSecs>
         </timing>
-        <minimumHdrPercentOfScreen>0</minimumHdrPercentOfScreen>
+        <minimumHdrPercentOfScreen>0.2</minimumHdrPercentOfScreen>
         <!--sdrHdrRatioMap, backed by spline, must have at least two entries -->
         <sdrHdrRatioMap>
             <point>

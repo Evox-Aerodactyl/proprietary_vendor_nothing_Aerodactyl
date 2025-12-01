@@ -7,6 +7,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/product/etc/sysconfig/felica-allowlist.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/felica-allowlist.xml \
+    vendor/nothing/Aerodactyl/proprietary/system/etc/sysconfig/preinstalled-packages-audioeffect.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/preinstalled-packages-audioeffect.xml \
     vendor/nothing/Aerodactyl/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
     vendor/nothing/Aerodactyl/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6886/ParameterDB_ae.db:$(TARGET_COPY_OUT_VENDOR)/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6886/ParameterDB_ae.db \
@@ -170,148 +171,18 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/aurisys_config_hifi3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_hifi3.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/aurisys_config_rv.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aurisys_config_rv.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/bh3.dla:$(TARGET_COPY_OUT_VENDOR)/etc/bh3.dla \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/AI_Seg_v0.2.29.1_nothing.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/AI_Seg_v0.2.29.1_nothing.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/CFR_para4_Nothing_23111_UW_v8200-4.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_23111_UW_v8200-4.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/CFR_para4_Nothing_23111_W_v8210-1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_23111_W_v8210-1.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/CFR_para4_Nothing_M_v100-8_AI.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_M_v100-8_AI.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/CFR_para4_Nothing_UW_v101-5_AI.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/CFR_para4_Nothing_UW_v101-5_AI.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/M_Rater_Defect_v1.0.14_arm64_ppl3.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/M_Rater_Defect_v1.0.14_arm64_ppl3.model \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/Ndot-55.otf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/Ndot-55.otf \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/anc/sat_mecp.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/anc/sat_mecp.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/arcsoft_dualcam_calibration.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/arcsoft_dualcam_calibration.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/bokeh_caldata_uw_golden.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/bokeh_caldata_uw_golden.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/default_params.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/default_params.xml \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/facesr.sensetime.model:$(TARGET_COPY_OUT_VENDOR)/etc/camera/facesr.sensetime.model \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/aifeiertieta/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/aifeiertieta/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/hsl.vert:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/hsl.vert \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/len.frag:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/len.frag \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/boli/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/boli/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilin/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilin/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/feilinheibai/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/feilinheibai/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupian/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupian/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/fupianV2/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/fupianV2/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/heibaidianying/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/heibaidianying/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/lengdiao/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/lengdiao/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/meishi/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/meishi/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/nuandiao/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/nuandiao/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/stretch/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/stretch/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/yinyan/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/yinyan/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhengpian/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhengpian/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/zhigan/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/zhigan/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/config.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/effect_content.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/effect_content.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/filter.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/filter_effect3.fs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter_effect3.fs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/filter_effect3.vs:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/filter_effect3.vs \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/icon.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/icon.png \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/filter/ziran/params.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/filter/ziran/params.json \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/lens_distortion_calibration.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/lens_distortion_calibration.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/morphoVideoEIS.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morphoVideoEIS.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/morphoZoomEIS.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morphoZoomEIS.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/morpho_raw_deep_denoise_model.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morpho_raw_deep_denoise_model.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/morpho_raw_deep_denoise_tuning_params.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/morpho_raw_deep_denoise_tuning_params.xml \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/nothing_node.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/nothing_node.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/nothing_noise_stat.bin:$(TARGET_COPY_OUT_VENDOR)/etc/camera/nothing_noise_stat.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/camera/ntcamoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ntcamoverridesettings.txt \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/cust_color.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_color.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/cust_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_pq.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/cust_silky_brightness.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cust_silky_brightness.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/default_pd_calibration.bin:$(TARGET_COPY_OUT_VENDOR)/etc/default_pd_calibration.bin \
+    vendor/nothing/Aerodactyl/proprietary/vendor/etc/dirac/dirac_resource.dar:$(TARGET_COPY_OUT_VENDOR)/etc/dirac/dirac_resource.dar \
+    vendor/nothing/Aerodactyl/proprietary/vendor/etc/dirac/interface.json:$(TARGET_COPY_OUT_VENDOR)/etc/dirac/interface.json \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/displayconfig/display_id_4627039422300187648.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4627039422300187648.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/ecc_list_OP01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list_OP01.xml \
@@ -460,6 +331,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/panel-rm692h5-boe-cmd_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/panel-rm692h5-boe-cmd_pq.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/panel-rm692h5-boe-rm-cmd_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/panel-rm692h5-boe-rm-cmd_pq.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/panel-rm692h5-vnx-cmd_pq.xml:$(TARGET_COPY_OUT_VENDOR)/etc/panel-rm692h5-vnx-cmd_pq.xml \
+    vendor/nothing/Aerodactyl/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-extended-seccomp-policy \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/android.hardware.media.c2@1.2-mediatek-seccomp-policy \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
@@ -533,27 +405,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     APUWareApusysAidlServer \
     APUWareUtilsServer \
-    com.nothing.node.b2y \
-    com.nothing.node.beauty \
-    com.nothing.node.bokehcapture \
-    com.nothing.node.bokehhdr \
-    com.nothing.node.cfr \
-    com.nothing.node.darkvision \
-    com.nothing.node.dmp \
-    com.nothing.node.filter \
-    com.nothing.node.frt \
-    com.nothing.node.jpeg \
-    com.nothing.node.jpegr \
-    com.nothing.node.ldc \
-    com.nothing.node.memcpy \
-    com.nothing.node.mmf \
-    com.nothing.node.p2y \
-    com.nothing.node.portrait \
-    com.nothing.node.supernight \
-    com.nothing.node.superportraitnight \
-    com.nothing.node.watermark \
-    com.nothing.node.y2y \
-    com.nothing.node.yuvsr \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
@@ -613,22 +464,9 @@ PRODUCT_PACKAGES += \
     libapu_mdw \
     libapu_mdw_batch \
     libapusys \
-    libarcsoft_aiscenedetection \
-    libarcsoft_beautyshot \
-    libarcsoft_dark_vision_raw \
-    libarcsoft_dualcam_refocus_image \
-    libarcsoft_dualcam_refocus_video \
     libarcsoft_hdr_detection \
     libarcsoft_high_dynamic_range \
-    libarcsoft_mf_superresolution \
-    libarcsoft_native_hdrbokeh_engine \
     libarcsoft_night_video \
-    libarcsoft_portrait_distortion_correction \
-    libarcsoft_portrait_super_night_raw \
-    libarcsoft_singlecam_bokeh \
-    libarcsoft_super_night_raw \
-    libarcsoft_superportrait \
-    libarcsoft_watermark \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
     libasn1c_core \
@@ -661,7 +499,6 @@ PRODUCT_PACKAGES += \
     libcamalgo.utility \
     libcamalgo.vsdofUtil \
     libcamalgo.warp \
-    libcamxextension_night \
     libcares_naptr \
     libcarrierconfig \
     libccci_util \
@@ -679,10 +516,8 @@ PRODUCT_PACKAGES += \
     libconnfem \
     libcustom_nvram \
     libcvsd_mtk \
+    libdirac \
     libdlrmsc \
-    libentropy \
-    libentropy_ae \
-    libentropy_models \
     libfeaturepolicy \
     libfgauge_gm30 \
     libfile_op \
@@ -721,9 +556,6 @@ PRODUCT_PACKAGES += \
     libmml \
     libmmprofile \
     libmnetlink_v104 \
-    libmorpho_RapidEffect \
-    libmorpho_RawDeepDenoise \
-    libmouth_mask_detection.arcsoft \
     libmpbase \
     libmsbc_mtk \
     libmtk-ril \
@@ -775,27 +607,13 @@ PRODUCT_PACKAGES += \
     libnir_neon_driver_ndk.mtk.vndk \
     libnpagent \
     libnpagent_server \
-    libntcamallocator \
-    libntcamcommonutils \
-    libntcamera2ndk_vendor \
-    libntcamextened \
-    libntcamimage_io \
-    libntcammetadata \
-    libntcampipepb \
-    libntcamselector \
-    libntcamskia \
-    libntcamthread \
-    libntcamultrahdr \
-    libntcamyuv \
     libntf \
-    libntofflinepostproc \
     libnvram \
     libnvram_sec \
     libnxp_extamp_intf \
     libnxpsmartpaparser \
     liboemcrypto \
     libpixelflinger \
-    libportrait_repair_apu \
     libpqframework \
     libpqhdrmetaparser \
     libpqsharememory \
@@ -817,7 +635,6 @@ PRODUCT_PACKAGES += \
     libsimlock \
     libspeech_enh_lib \
     libspeechparser_vendor \
-    libstmobile_rater \
     libstorage_otp \
     libsysenv \
     libtflite_mtk \
@@ -1192,6 +1009,7 @@ PRODUCT_PACKAGES += \
     s5kjn1_mipi_raw_tuning \
     s5kjn1front_mipi_raw_IdxMgr \
     s5kjn1front_mipi_raw_tuning \
+    libdiraceffect_NT \
     libspatializer \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.apusys-V1-ndk \
@@ -1288,6 +1106,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
     vendor.mediatek.hardware.videotelephony@1.0 \
+    NothingAudioEffectService \
     MobileFeliCaClient \
     MobileFeliCaMenuMainApp \
     MobileFeliCaSettingApp \
