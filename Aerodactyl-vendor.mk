@@ -415,7 +415,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     audio.primary.mediatek \
-    audio.r_submix.mediatek \
     fingerprint.mt6886 \
     gps.default \
     hwcomposer.mtk_common \
@@ -629,7 +628,6 @@ PRODUCT_PACKAGES += \
     librgbwlightsensor \
     librilfusion \
     librpc \
-    librt_extamp_intf \
     libscltm \
     libsensor_extension \
     libsimlock \
@@ -638,6 +636,7 @@ PRODUCT_PACKAGES += \
     libstorage_otp \
     libsysenv \
     libtflite_mtk \
+    libtinyxml2-bp2a \
     libtranslator_mapi_v3.0 \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
@@ -1215,7 +1214,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_jpegtool \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_audio_primary_mt6886_so \
-    vendor_lib64_hw_audio_r_submix_mt6886_so \
     vendor_lib64_hw_gatekeeper_trustonic_so \
     vendor_lib64_hw_gatekeeper_default_so \
     vendor_lib64_hw_android_hardware_graphics_allocator@4_0-impl-mediatek_so \

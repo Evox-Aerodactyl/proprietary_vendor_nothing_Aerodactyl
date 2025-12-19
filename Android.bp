@@ -409,7 +409,7 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "libaudioutils",
                 "libtinyalsa",
-                "libtinyxml2",
+                "libtinyxml2-bp2a",
                 "libaudiotoolkit_vendor",
                 "libmedia_helper",
                 "libladder",
@@ -431,36 +431,6 @@ cc_prebuilt_library_shared {
                 "libgoodixspeech",
                 "lib_lvacfs",
                 "liblvacfs_wrapper",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "audio.r_submix.mediatek",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/audio.r_submix.mediatek.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libmedia_helper",
-                "libutils",
-                "libnbaio_mono",
                 "libc++",
                 "libc",
                 "libm",
@@ -935,7 +905,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libpq_prot",
                 "libhidlmemory",
-                "libtinyxml2",
+                "libtinyxml2-bp2a",
                 "vendor.mediatek.hardware.pq_aidl-V1-ndk",
                 "libbinder_ndk",
                 "libbinder",
@@ -6407,7 +6377,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "liblog",
-                "libtinyxml2",
+                "libtinyxml2-bp2a",
                 "libc++",
                 "libc",
                 "libm",
@@ -6727,39 +6697,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "librt_extamp_intf",
-    owner: "nothing",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/librt_extamp_intf.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "libtinyalsa",
-                "libtinyxml2",
-                "liblog",
-                "libnvram",
-                "libcrypto",
-                "libssl",
-                "libfile_op",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libscltm",
     owner: "nothing",
     strip: {
@@ -6964,6 +6901,31 @@ cc_prebuilt_library_shared {
                 "libtextclassifier_hash",
                 "libnativewindow",
                 "libion",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libtinyxml2-bp2a",
+    owner: "nothing",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtinyxml2-bp2a.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
                 "libc",
                 "libm",
                 "libdl",
@@ -14678,7 +14640,7 @@ cc_prebuilt_library_shared {
                 "libhidlmemory",
                 "libpqsharememory",
                 "libpq_prot",
-                "libtinyxml2",
+                "libtinyxml2-bp2a",
                 "libpqxmlparser",
                 "vendor.mediatek.hardware.mmlpq-V2-ndk",
                 "libbinder_ndk",
@@ -24465,13 +24427,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/hw/audio.primary.mt6886.so",
     symlink_target: "/vendor/lib64/hw/audio.primary.mediatek.so",
-}
-
-install_symlink {
-    name: "vendor_lib64_hw_audio_r_submix_mt6886_so",
-    soc_specific: true,
-    installed_location: "lib64/hw/audio.r_submix.mt6886.so",
-    symlink_target: "/vendor/lib64/hw/audio.r_submix.mediatek.so",
 }
 
 install_symlink {
