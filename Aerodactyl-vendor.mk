@@ -667,7 +667,6 @@ PRODUCT_PACKAGES += \
     libwpfa \
     libwvaidl \
     arm.graphics-V3-ndk \
-    arm.mali.platform-V1-ndk \
     imx615_mipi_raw_IdxMgr \
     imx615_mipi_raw_tuning \
     lib3a.ae.core \
@@ -1273,7 +1272,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_hw_sensors_mt6886_so \
     vendor_lib64_arm_graphics-V3-ndk_so \
-    vendor_lib64_arm_mali_platform-V1-ndk_so \
     vendor_lib64_imx615_mipi_raw_IdxMgr_so \
     vendor_lib64_imx615_mipi_raw_tuning_so \
     vendor_lib64_lib3a_ae_core_so \
