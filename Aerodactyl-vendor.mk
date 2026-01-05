@@ -504,9 +504,15 @@ PRODUCT_PACKAGES += \
     libccci_util \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
+    libcodec2_hidl@1.0-v33 \
+    libcodec2_hidl@1.1-v33 \
+    libcodec2_hidl@1.2-v33 \
+    libcodec2_hidl_plugin-v33 \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
+    libcodec2_soft_common-v33 \
+    libcodec2_vndk-v33 \
     libcodec2_vpp_AIMEMC_plugin \
     libcodec2_vpp_AISR_plugin \
     libcodec2_vpp_mi_plugin \
@@ -631,9 +637,11 @@ PRODUCT_PACKAGES += \
     librpc \
     libscltm \
     libsensor_extension \
+    libsfplugin_ccodec_utils-v33 \
     libsimlock \
     libspeech_enh_lib \
     libspeechparser_vendor \
+    libstagefright_bufferqueue_helper-bp2a \
     libstorage_otp \
     libsysenv \
     libtflite_mtk_vendor \
