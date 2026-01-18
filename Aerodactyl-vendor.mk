@@ -404,6 +404,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg
 
 PRODUCT_PACKAGES += \
+    libnfc_vendor_extn_st \
     APUWareApusysAidlServer \
     APUWareUtilsServer \
     libGLES_meow \
