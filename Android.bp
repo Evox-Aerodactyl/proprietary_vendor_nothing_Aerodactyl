@@ -24298,24 +24298,6 @@ android_app_import {
 }
 
 dex_import {
-    name: "mediatek-common",
-    owner: "nothing",
-    jars: [
-        "proprietary/system_ext/framework/mediatek-common.jar",
-    ],
-    system_ext_specific: true,
-}
-
-dex_import {
-    name: "mediatek-framework",
-    owner: "nothing",
-    jars: [
-        "proprietary/system_ext/framework/mediatek-framework.jar",
-    ],
-    system_ext_specific: true,
-}
-
-dex_import {
     name: "mediatek-ims-base",
     owner: "nothing",
     jars: [

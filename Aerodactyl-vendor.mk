@@ -1167,8 +1167,6 @@ PRODUCT_PACKAGES += \
     MobileFeliCaWebPluginBoot \
     ImsService \
     MtkGbaService \
-    mediatek-common \
-    mediatek-framework \
     mediatek-ims-base \
     mediatek-ims-common \
     mediatek-ims-extension-plugin \
