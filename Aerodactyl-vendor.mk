@@ -672,7 +672,6 @@ PRODUCT_PACKAGES += \
     libvpu \
     libwa_opticalzoomfactor \
     libwa_sat \
-    libwapi \
     libwpfa \
     libwvaidl \
     arm.graphics-V3-ndk \
