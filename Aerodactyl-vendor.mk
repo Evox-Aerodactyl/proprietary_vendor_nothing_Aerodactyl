@@ -634,7 +634,6 @@ PRODUCT_PACKAGES += \
     libstorage_otp \
     libsysenv \
     libtflite_mtk_vendor \
-    libtinyxml2-bp2a \
     libtranslator_mapi_v3.0 \
     libtranslator_mdmi_v2.8.2 \
     libtranslator_utils \
